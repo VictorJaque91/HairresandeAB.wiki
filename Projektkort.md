@@ -26,8 +26,8 @@ Vi prioriterar dessa funktioner eftersom de löser salongens viktigaste problem.
 **Kanban** eftersom projektet har en kort tidsram och vi behöver kunna ändra prioriteringar under arbetets gång. När vi upptäcker att en funktion är viktigare kan vi flytta upp den i backloggen utan att behöva vänta på en ny sprint. Vi använder en gemensam tavla för att följa arbetet och fokuserar på att slutföra en uppgift innan vi börjar med nästa. Vi har regelbundna avstämningar för att följa upp arbetet och förbättra vårt arbetssätt.
 
 ## Roller
-- En person ansvarar för att prioritera backloggen utifrån Britt-Maries behov.
-- En person ansvarar för att följa upp arbetsflödet och se till att Kanban-reglerna följs.
+- Apinya ansvarar för att prioritera backloggen utifrån Britt-Maries behov.
+- Victor ansvarar för att följa upp arbetsflödet och se till att Kanban-reglerna följs.
 - Alla fem gruppmedlemmar deltar i utvecklingen, testningen och granskningen av koden.
 - Alla bidrar till projektets dokumentation och slutdemo.
 
