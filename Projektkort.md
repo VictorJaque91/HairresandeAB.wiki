@@ -46,7 +46,7 @@ Vi kommer inte att utveckla:
 - Ingen avancerad behörighetskontrol.
 
 ## Regler för flödet
-- WIP limit: högst 2 uppgifter i Pågår och 2 i Granskas.
+- WIP limit: högst 5 uppgifter i Pågår.
 - Vi hämtar alltid den högst prioriterade uppgiften från Backloggen.
 - Vi granskar pågående Pull Requests innan vi startar för många nya uppgifter.
 - Vi uppdaterar tavlan när uppgifternas status ändras.
