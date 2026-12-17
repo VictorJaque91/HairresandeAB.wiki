@@ -41,7 +41,7 @@ Vi prioriterar dessa funktioner eftersom de löser salongens viktigaste problem.
 Vi kommer inte att utveckla:
 - Riktiga betalningar.
 - Utskick av SMS eller e-post.
-- Personlig inloggning eller användarkonton.
+- Endast frisörerna har inloggning till systemet.
 - Statistik eller ekonomiska rapporter.
 - Ingen avancerad behörighetskontrol.
 
