@@ -8,7 +8,7 @@ Samarbetet: Genom att arbeta tillsammans och använda en gemensam Kanban-tavla k
 
 Leveransförmågan: Kanban gjorde det möjligt för oss att ändra prioriteringar under projektets gång. Om vi upptäckte att en funktion, exempelvis avbokning av tider, var viktigare än en annan funktion kunde vi flytta upp den i backloggen utan att behöva vänta till nästa sprint.
 
-Kvaliteten: Vi använder Pull Requests för att granska koden innan vi merga den till Main. GitHub Actions hjälpte oss att kontrollera att koden fungerade och att testerna godkändes. Genom att begränsa antalet uppgifter under granskning kunde vi fokusera på att slutföra pågående arbete innan vi började med nya uppgifter.
+Kvaliteten: Vi använder Pull Requests för att granska koden innan vi merga den till Main. GitHub Actions hjälper oss att kontrollera att koden fungerade och att testerna godkändes. Genom att begränsa antalet uppgifter under granskning kunde vi fokusera på att slutföra pågående arbete innan vi började med nya uppgifter.
 
 ## Hur väl resultatet mötte Britt-Maries behov
 
