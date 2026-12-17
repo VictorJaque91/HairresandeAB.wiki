@@ -12,10 +12,12 @@ Målet är att skapa ett fungerande system där kunder själv kan registrera sin
 - Kunderna – behöver kunna boka en tid hos rätt frisör och även kunna avboka.
 
 ## MVP
-1. Registrera och visa kunder.
-2. Skapa bokningar i kalendern.
-3. Välja frisör och se lediga tider och välja behandling.
-4. Förhindra dubbelbokningar.
+1. Registrera kund – Kunden kan registrera sig med namn, telefonnummer och e-postadress.
+2. Välja frisör – Kunden kan välja vilken frisör den vill boka hos.
+3. Välja behandling – Kunden kan välja vilken behandling den vill ha, exempelvis klippning, färgning eller slingor.
+4. Visa lediga tider – Systemet visar tillgängliga tider baserat på vald frisör och behandlingens längd.
+5. Boka tid – Kunden kan välja en ledig tid och bekräfta sin bokning.
+6. Avboka tid – Kunden kan avboka en befintlig bokning.
 
 Vi prioriterar dessa funktioner eftersom de löser salongens viktigaste problem. Övriga funktioner får vänta tills MVP:n fungerar.
 
