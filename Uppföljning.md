@@ -1,29 +1,38 @@
-## Avstämningen [datum]
-**Med:** [namn]
+## Avstämningen 17 december 2026
+**Med:** Victor Jaque, Carlous Khouri, Jon Hellman, Apinya Kruemyanang & Hachem Draoui
+
 ### Vad är klart
-[Det som är klart enligt Definition of Done. Scrum: nådde vi Sprint Goal för sprint
-1? Kanban: vilka kort blev klara, och var fastnade korten?]
-**Britt-Marie skulle ha sagt:** [...]
-**Ändringar i backloggen (Scrum) eller var korten fastnade (Kanban):** [...]
+Fram till dagens möte hade vi hunnit klart med följande kort: Lägga till kund #6, Se lediga tider hos vald frisör #4, Välja frisör #15, Koppla kund till bokning #14, Lägga till bokning i kalender #2
+
+Vi var nästan klara med följande kort, endast granskning saknades: Förhindra dubbelbokningar #5, Registrera betalningar #12, Är det betalt? #7,Avboka kunder #13, Skapa inloggning #19 och Olika behandlningar #9 
+
 ### Halvtidsretro: Lean Coffee
-**Metodvalet:** [har metoden hjälpt oss, vad har den kostat, och ändrar vi något?]
-**Exempel till sidan Reflektion:** [något som hände i projektet och som visar hur
-metoden påverkade samarbetet, leveransförmågan eller kvaliteten]
-**Riskerna:** [se kolumnen Uppföljning på sidan Risker. Nya eller ändrade risker:]
+**Metodvalet:** Vi använde oss av Kanban-tavla som metod. Vi tyckte den har varit bra när vi mobbprogrammerat då alla har haft en översikt på vad som förväntas göra och vi har gemensamt valt vad vi ska arbeta på. Vi skulle ha kunnat från början kanske utsett någon ansvarig över alla kort, men vi anser att samarbetet har fungerat bra och vi har alla tagit ansvar för vad som ska göras.
+
+**Exempel till sidan Reflektion:** Som tidigare nämnt kunde vi ha utsett någon ansvarig över korten men vi har ändå lyckats bryta ner varje problem till egna kort. Vi har inte behövt fylla på kort med tiden då vi fått ner allt i början.
+
+**Riskerna:** Alla risker är åtgärdade förutom tidsbrist, men vi har betat av de högst prioriterade issuen, och vi har behållt de risker vi ansåg från början
+
 | Ämne | Röster | Vad tar vi med oss? |
 |---|---|---|
-| | | |
+| Arbetsfördelning | 4 | Ingen uppdelning från början men vi har automatiskt hamnat i olika roller. Vi tar med oss att i framtiden sätta upp roller direkt så alla vet vad man ansvarar över |
+| Skriva bättre User-stories | 4 | Vi kommer i framtiden skriva mer riktiga User-stories för att få en bättre bild på varför ett issue behövs implementeras |
+| Tydligare plan | 3 | Vi hade kraven men ingen tydlig målbild. I framtiden kommer vi sätta oss i början och fundera mer på design och hur systemet ska sättas upp |
+| Mobb-timer | 2 | Vi glömde sätta timer från början så blev lite höftade tider. Vi kommer i framtiden börja med timer direkt. | 
+
 **Åtgärder** (en till tre):
 | Åtgärd | Ansvarig | Så ser vi om den hjälpte | Snabb uppföljning: när? | Issue |
 |---|---|---|---|---|
 | | | | | #[nummer] |
+
 ### Vad vi ändrade
-[Scrum: Sprint Goal för sprint 2. Kanban: ny ordning i backloggen, ändrade WIP
-limits eller regler.]
-**Ändrade risker:** [...]
+Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya blev produktägare och Victor ansvarig över arbetet. 
+
 ## Viktiga beslut
 | Datum | Beslut | Varför |
 |---|---|---|
-| | | |
+| 17 December | Tydligare roller | För att strukturera rollerna och ge varje person ett ansvarsområde |
+| 17 December | Uppdelning av Wiki-sidan | Så att alla får vara med och skriva en del i Wikin |
+
 ## Avslutande retro
 [Fylls i efter slutdemon.]
