@@ -12,7 +12,14 @@ Kvaliteten: Vi använder Pull Requests för att granska koden innan vi merga den
 
 ## Hur väl resultatet mötte Britt-Maries behov
 
+Bokningssystemet gör det enklare för Hårresande AB att hantera kunder och bokningar. Kunderna kan välja frisör och behandling, se lediga tider samt boka och avboka tider. Frisörerna kan logg ain, se bokningar och hantera sina egna scheman.
+
+Systemet hjälper till att minska risken för dubbelbokningar och ger salongen en bättre överblick över bokningarna. Vissa funktioner kan fortfarande behöva utvecklas vidare. 
+
 ## AI som stöd
 
 ## När en annan metod hade passat bättre
+
+Scrum hade passat bättre om projektet var större och haft tydliga mål för varje sprint. Sprint Reviews hade också gett oss gasta tillfällen att visa 
+upp arbetet och få feedback från Britt-Marie. Eftersom vårt projekt hade en kort tidsram och krävde flexibilitet som passade Kanban bättre.
 
