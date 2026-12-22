@@ -36,7 +36,7 @@ Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya ble
 | 17 December | Uppdelning av Wiki-sidan | Så att alla får vara med och skriva en del i Wikin |
 
 ## Avslutande retro
-**Datum:** 22 December\
+**Datum:** 22 December 2022\
 **Med:** [namn]
 ### Åtgärderna från halvtidsretron
 - [Åtgärd]: blev den av, och hjälpte den?
