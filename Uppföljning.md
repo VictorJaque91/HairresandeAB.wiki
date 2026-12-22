@@ -37,7 +37,7 @@ Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya ble
 
 ## Avslutande retro
 **Datum:** 22 December 2026\
-**Med:** [namn]
+**Med:** Victor Jaque, Carlous Khouri, Jon Hellman, Apinya Kruemyanang & Hachem Draoui
 ### Åtgärderna från halvtidsretron
 - [Åtgärd]: blev den av, och hjälpte den?
 Det gick bra, den har hjälpt oss att få en klarare bild på projektet.
