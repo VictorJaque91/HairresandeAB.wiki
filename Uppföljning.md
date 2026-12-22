@@ -23,7 +23,8 @@ Vi var nästan klara med följande kort, endast granskning saknades: Förhindra 
 **Åtgärder** (en till tre):
 | Åtgärd | Ansvarig | Så ser vi om den hjälpte | Snabb uppföljning: när? | Issue |
 |---|---|---|---|---|
-| | | | | #[nummer] |
+| Börja använda mobbtimer direkt | Hela gruppen | - | Uppföljning efter demo | #/ |
+| Sätta upp tydliga roller | Hela gruppen | Vi kom fram till resultat snabbare | Vid retrospektiv | #/ |
 
 ### Vad vi ändrade
 Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya blev produktägare och Victor ansvarig över arbetet. 
