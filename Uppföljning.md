@@ -36,4 +36,17 @@ Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya ble
 | 17 December | Uppdelning av Wiki-sidan | Så att alla får vara med och skriva en del i Wikin |
 
 ## Avslutande retro
-[Fylls i efter slutdemon.]
+**Datum:** [datum]\
+**Med:** [namn]
+### Åtgärderna från halvtidsretron
+- [Åtgärd]: blev den av, och hjälpte den?
+### Plus: vad fungerade bra?
+-
+### Minus: vad kan bli bättre?
+-
+### Varför blev det så?
+-
+### Hade en annan metod passat bättre?
+-
+### Till nästa projekt
+-
