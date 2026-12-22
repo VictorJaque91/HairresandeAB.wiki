@@ -40,13 +40,18 @@ Efter vårat retrospektiv samtal satte vi upp mer tydliga roller där Apinya ble
 **Med:** [namn]
 ### Åtgärderna från halvtidsretron
 - [Åtgärd]: blev den av, och hjälpte den?
+Det gick bra, den har hjälpt oss att få en klarare bild på projektet.
 ### Plus: vad fungerade bra?
--
+- Mobbprogramering har fungerat bra, där alla fick vara med att delta o projektet.
+- Kanban-tavlan har fungerat jättebra. Vi fick tydligt se vad vi behövde göra och det gör att arbetetet inte fastnat så mycket.
 ### Minus: vad kan bli bättre?
--
+- Hålla tid på mobbprogrammeringen. 
 ### Varför blev det så?
--
+- Vissa delar tog längre tid och vissa tog kortare tid. Det gjorde att vissa gånger få en att arbeta mer eller mindre än de andra.
 ### Hade en annan metod passat bättre?
--
+- Nej men om det är större och längre projekt skulle Scrum passat bättre.
 ### Till nästa projekt
--
+- Fortsattning med mobbprogramering. 
+- Samarbeten var bra.
+- Lägga mer tid på planering och testning för att undvika problem i slutet av projektet.
+- Använda rätt metod.
