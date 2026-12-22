@@ -18,6 +18,8 @@ Systemet hjälper till att minska risken för dubbelbokningar och ger salongen e
 
 ## AI som stöd
 
+När vi använde AI så var det för att utföra kodning och att testa idéerna om hur vi vill hemsidan att fungera eller för att integrera och skapa nya funktioner till programmet. AI användes inte för att skriva Wikin.
+
 ## När en annan metod hade passat bättre
 
 Scrum hade passat bättre om projektet var större och haft tydliga mål för varje sprint. Sprint Reviews hade också gett oss gasta tillfällen att visa 
